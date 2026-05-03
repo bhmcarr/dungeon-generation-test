@@ -26,7 +26,7 @@ func _generate_rooms():
 	add_child(first_room)
 	placed_rooms.push_back(first_room)
 	
-	for i in range(0, 1000):
+	for i in range(0, 100000):
 		# pick a random room
 		var new_room = rooms[rng.randi_range(0, rooms.size()-1)].instantiate()
 		add_child(new_room)
