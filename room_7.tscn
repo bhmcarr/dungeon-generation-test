@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://cpnt145vvgp0m"]
+
+[ext_resource type="Script" uid="uid://b2l3hplbom3xf" path="res://room.gd" id="1_v47wm"]
+[ext_resource type="PackedScene" uid="uid://cf04jxoaby4ir" path="res://exit.tscn" id="2_p0njb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qjtsn"]
+size = Vector2(48, 88)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v47wm"]
+size = Vector2(48, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p0njb"]
+size = Vector2(48, 88)
+
+[node name="Room3" type="Node2D" unique_id=780027239]
+script = ExtResource("1_v47wm")
+
+[node name="OverlapHitbox" type="Area2D" parent="." unique_id=987907767]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="OverlapHitbox" unique_id=5154165]
+position = Vector2(24, 44)
+shape = SubResource("RectangleShape2D_qjtsn")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="OverlapHitbox" unique_id=524750423]
+position = Vector2(-24, 72)
+shape = SubResource("RectangleShape2D_v47wm")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="OverlapHitbox" unique_id=813109026]
+position = Vector2(-72, 44)
+shape = SubResource("RectangleShape2D_p0njb")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=496523984]
+offset_right = 48.0
+offset_bottom = 88.0
+color = Color(0.36307395, 0.6893984, 0.7643498, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=428417229]
+offset_left = -96.0
+offset_right = -48.0
+offset_bottom = 88.0
+color = Color(0.36307395, 0.6893984, 0.7643498, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="." unique_id=1764003666]
+offset_left = -48.0
+offset_top = 56.0
+offset_bottom = 88.0
+color = Color(0.36307395, 0.6893984, 0.7643498, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1498452302]
+offset_left = 16.0
+offset_top = -8.0
+offset_right = 32.0
+color = Color(0.36307395, 0.6893984, 0.7643498, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="." unique_id=1498137070]
+offset_left = -80.0
+offset_top = -8.0
+offset_right = -64.0
+color = Color(0.36307395, 0.6893984, 0.7643498, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="." unique_id=250376940]
+offset_left = -32.0
+offset_top = 88.0
+offset_right = -16.0
+offset_bottom = 96.0
+color = Color(0.36307395, 0.6893984, 0.7643498, 1)
+
+[node name="Exits" type="Node2D" parent="." unique_id=401428247]
+
+[node name="Exit2" parent="Exits" unique_id=268718708 instance=ExtResource("2_p0njb")]
+position = Vector2(24, -8)
+
+[node name="Exit3" parent="Exits" unique_id=1581687013 instance=ExtResource("2_p0njb")]
+position = Vector2(-72, -8)
+
+[node name="Exit4" parent="Exits" unique_id=821334407 instance=ExtResource("2_p0njb")]
+position = Vector2(-24, 96)
+exit_type = 1

@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bfad648qpg1jm"]
+
+[ext_resource type="Script" uid="uid://b2l3hplbom3xf" path="res://room.gd" id="1_7hp4u"]
+[ext_resource type="PackedScene" uid="uid://cf04jxoaby4ir" path="res://exit.tscn" id="2_h83ob"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7hp4u"]
+size = Vector2(48, 48)
+
+[node name="Room2" type="Node2D" unique_id=780027239]
+script = ExtResource("1_7hp4u")
+
+[node name="OverlapHitbox" type="Area2D" parent="." unique_id=987907767]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="OverlapHitbox" unique_id=5154165]
+position = Vector2(24, 24)
+shape = SubResource("RectangleShape2D_7hp4u")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=496523984]
+offset_right = 48.0
+offset_bottom = 48.0
+color = Color(0, 0, 1, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=638728149]
+offset_left = -8.0
+offset_top = 16.0
+offset_bottom = 32.0
+color = Color(0, 0, 1, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1498452302]
+offset_left = 48.0
+offset_top = 16.0
+offset_right = 56.0
+offset_bottom = 32.0
+color = Color(0, 0, 1, 1)
+
+[node name="Exits" type="Node2D" parent="." unique_id=401428247]
+
+[node name="Exit" parent="Exits" unique_id=1581687013 instance=ExtResource("2_h83ob")]
+position = Vector2(-8, 24)
+exit_type = 3
+
+[node name="Exit2" parent="Exits" unique_id=268718708 instance=ExtResource("2_h83ob")]
+position = Vector2(56, 24)
+exit_type = 2
